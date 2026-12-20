@@ -1,0 +1,11 @@
+{
+  "name": "دفتري",
+  "short_name": "دفتري",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#071326",
+  "theme_color": "#08172e",
+  "description": "دفاتر وملاحظات رقمية"
+}
